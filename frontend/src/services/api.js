@@ -1,0 +1,1 @@
+// for the axios setup and the backend live connection. holds a bearer token (auth token) , so that it can access the protected routes.
